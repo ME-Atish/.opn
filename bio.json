@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "Mohammad Erfan Atashrou",
+  "description": "Back-end Developer",
+  "sections": [
+    {
+      "title": "About Me",
+      "type": "text",
+      "content": "I am a junior back-end developer who started programming a year ago and have experience working with Node.js and Express.js. I also have experience working with RestFull-API and I am currently focusing on strengthening the SQL language. I work with Javascript and Typescript."
+    },
+    {
+      "title": "Project",
+      "type": "list",
+      "items": [
+        {
+          "title": "meat-hotel",
+          "description": "An open source project for managing rental houses and villas",
+          "url": "https://github.com/ME-Atish/meat-hotel",
+          "date": "2025"
+        }
+      ]
+    },
+    {
+      "title": "Socials",
+      "type": "links",
+      "links": [
+        {
+          "title": "Telegram",
+          "url": "https://t.me/MEAtish"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/ME-Atish"
+        }
+      ]
+    }
+  ]
+}
